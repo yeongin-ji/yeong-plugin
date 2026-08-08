@@ -1,0 +1,8 @@
+{
+  "name": "gws",
+  "description": "Google Workspace 자동화 — 일일 할 일 목록, 자연어 todo 추가/완료, 자연어 일정 관리",
+  "author": {
+    "name": "yeongin"
+  },
+  "keywords": ["google-workspace", "tasks", "calendar", "productivity"]
+}
